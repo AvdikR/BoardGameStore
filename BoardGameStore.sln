@@ -1,0 +1,79 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.12.12412.261 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BoardGameStore.API", "BoardGameStore.API\BoardGameStore.API.csproj", "{CEC153E3-1904-4D73-B28D-26EAAE863079}"
+	ProjectSection(ProjectDependencies) = postProject
+		{36B968A4-58F1-4340-B5AD-4D003CF82B7B} = {36B968A4-58F1-4340-B5AD-4D003CF82B7B}
+		{C82F515B-A9BC-4E07-8654-1E09E1934483} = {C82F515B-A9BC-4E07-8654-1E09E1934483}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BoardGameStore.Domain", "BoardGameStore.Domain\BoardGameStore.Domain.csproj", "{C82F515B-A9BC-4E07-8654-1E09E1934483}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BoardGameStore.Application", "BoardGameStore.Application\BoardGameStore.Application.csproj", "{82CD4344-E6BC-470B-B8C0-C50828236E36}"
+	ProjectSection(ProjectDependencies) = postProject
+		{C82F515B-A9BC-4E07-8654-1E09E1934483} = {C82F515B-A9BC-4E07-8654-1E09E1934483}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BoardGameStore.Infrastructure", "BoardGameStore.Infrastructure\BoardGameStore.Infrastructure.csproj", "{36B968A4-58F1-4340-B5AD-4D003CF82B7B}"
+	ProjectSection(ProjectDependencies) = postProject
+		{82CD4344-E6BC-470B-B8C0-C50828236E36} = {82CD4344-E6BC-470B-B8C0-C50828236E36}
+		{C82F515B-A9BC-4E07-8654-1E09E1934483} = {C82F515B-A9BC-4E07-8654-1E09E1934483}
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "docs", "docs", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		docs\architecture.md = docs\architecture.md
+		docs\development-log.md = docs\development-log.md
+		docs\domain-model.md = docs\domain-model.md
+		docs\project-instructions.md = docs\project-instructions.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{C75B73A2-D58B-4ABE-A663-137251147AD9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{8EE745D8-80D0-4AB3-A5E3-2C9E03077BA8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BoardGameStore.Tests", "tests\BoardGameStore.Tests\BoardGameStore.Tests.csproj", "{B5113FCA-DC91-66A8-28F9-BB3795CC48F8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CEC153E3-1904-4D73-B28D-26EAAE863079}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CEC153E3-1904-4D73-B28D-26EAAE863079}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CEC153E3-1904-4D73-B28D-26EAAE863079}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CEC153E3-1904-4D73-B28D-26EAAE863079}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C82F515B-A9BC-4E07-8654-1E09E1934483}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C82F515B-A9BC-4E07-8654-1E09E1934483}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C82F515B-A9BC-4E07-8654-1E09E1934483}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C82F515B-A9BC-4E07-8654-1E09E1934483}.Release|Any CPU.Build.0 = Release|Any CPU
+		{82CD4344-E6BC-470B-B8C0-C50828236E36}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{82CD4344-E6BC-470B-B8C0-C50828236E36}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{82CD4344-E6BC-470B-B8C0-C50828236E36}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{82CD4344-E6BC-470B-B8C0-C50828236E36}.Release|Any CPU.Build.0 = Release|Any CPU
+		{36B968A4-58F1-4340-B5AD-4D003CF82B7B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{36B968A4-58F1-4340-B5AD-4D003CF82B7B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{36B968A4-58F1-4340-B5AD-4D003CF82B7B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{36B968A4-58F1-4340-B5AD-4D003CF82B7B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B5113FCA-DC91-66A8-28F9-BB3795CC48F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B5113FCA-DC91-66A8-28F9-BB3795CC48F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B5113FCA-DC91-66A8-28F9-BB3795CC48F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B5113FCA-DC91-66A8-28F9-BB3795CC48F8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{CEC153E3-1904-4D73-B28D-26EAAE863079} = {C75B73A2-D58B-4ABE-A663-137251147AD9}
+		{C82F515B-A9BC-4E07-8654-1E09E1934483} = {C75B73A2-D58B-4ABE-A663-137251147AD9}
+		{82CD4344-E6BC-470B-B8C0-C50828236E36} = {C75B73A2-D58B-4ABE-A663-137251147AD9}
+		{36B968A4-58F1-4340-B5AD-4D003CF82B7B} = {C75B73A2-D58B-4ABE-A663-137251147AD9}
+		{B5113FCA-DC91-66A8-28F9-BB3795CC48F8} = {8EE745D8-80D0-4AB3-A5E3-2C9E03077BA8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CFAFFF46-5DE5-4842-B658-82AB4A528A8C}
+	EndGlobalSection
+EndGlobal
